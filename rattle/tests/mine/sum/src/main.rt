@@ -1,0 +1,10 @@
+#![dialect(Rust)]
+
+fn main() {
+    let prices = vec![120u32, 45, 300, 15];
+    let mut total = 0u32;
+    for p in &prices {
+        total += p;
+    }
+    println!("{} items, total {}", prices.len(), total);
+}
